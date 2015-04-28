@@ -32,7 +32,7 @@ Screen Shot 4
 ![](https://raw.githubusercontent.com/fujiwarat/input-pad/master/web/images/screenshot4.png)
 <br />
 
-[input-pad Installation](http://github.com/fujiwarat/input-pad/blob/wiki/Installation.md) <br />
+[input-pad Installation](Installation) <br />
 [Input Pad Source Download](http://github.com/fujiwarat/input-pad/releases) <br />
 [IBus-Input-Pad Source Download](http://github.com/fujiwarat/ibus-input-pad/releases) <br />
 [Old Source Download](http://code.google.com/p/input-pad/downloads/list) <br />
