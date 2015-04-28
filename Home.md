@@ -1,4 +1,4 @@
-# Input Pad #
+# ![](https://raw.githubusercontent.com/fujiwarat/input-pad/master/data/input-pad.png) Input Pad #
 Input Pad is a tool to send characters to text applications by clicking various buttons.
 The command input-pad is a standalone application and ibus-input-pad provides input-pad on [IBus](http://code.google.com/p/ibus) (input method).
 
